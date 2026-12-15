@@ -1,0 +1,13 @@
+{
+  "name": "ask-iggy",
+  "version": "1.0.0",
+  "description": "Ask Iggy — MarketSizer's B2B GTM intelligence copilot for Gemini CLI. Say 'Ask Iggy', 'Hey Iggy', or 'Iggy...' to query company tech stacks, TriScore briefs, buying signals, and pipeline opportunities.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "ask-iggy": {
+      "httpUrl": "https://mcp.marketsizer.io/mcp",
+      "authProviderType": "dynamic_discovery",
+      "description": "MarketSizer Ask Iggy remote MCP server (Streamable HTTP + OAuth 2.1)"
+    }
+  }
+}
